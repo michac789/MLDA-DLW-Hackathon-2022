@@ -1,4 +1,5 @@
 # importing the libraries needed
+import utils.session
 import os
 import numpy as np
 import six.moves.urllib as urllib

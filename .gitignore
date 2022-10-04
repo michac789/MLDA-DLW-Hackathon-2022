@@ -1,4 +1,5 @@
 __pycache__/
-.vscode
 notes.txt
 speech_util.py
+config.bat
+node_modules
